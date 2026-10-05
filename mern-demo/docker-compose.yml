@@ -2,14 +2,14 @@ services:
   backend:
     build: ./server
     expose:
-      - "5000"
+      - "5001"
     env_file:
       - .env
     networks:
       - mern-network
 
   frontend:
-    build: ./client
+    image: tkhang980/mern-frontend:2.0
     ports:
       - "5000:5000"
     depends_on:

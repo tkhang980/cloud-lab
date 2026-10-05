@@ -95,8 +95,8 @@ function App() {
       <header className="page-header">
         <div className="brand-mark" aria-hidden="true">SV</div>
         <div>
-          <p className="eyebrow">CỔNG QUẢN LÝ ĐÀO TẠO</p>
-          <h1>Danh sách sinh viên</h1>
+          <p className="eyebrow">CỔNG QUẢN LÝ ĐÀO TẠO - V2.0</p>
+          <h1>Danh sách sinh viên 2.0</h1>
           <p className="subtitle">Quản lý hồ sơ sinh viên được lưu trực tiếp trên MongoDB Atlas.</p>
         </div>
       </header>
